@@ -41,7 +41,6 @@ A machine learning pipeline to predict ADHD diagnosis and biological sex from fM
 adhd-neuroimaging-prediction/
 ├── adhd_prediction.ipynb      # Main notebook with full pipeline
 ├── README.md
-└── requirements.txt
 ```
 
 ---
@@ -54,12 +53,7 @@ git clone https://github.com/Suman-um/adhd-neuroimaging-prediction.git
 cd adhd-neuroimaging-prediction
 ```
 
-**2. Install dependencies**
-```bash
-pip install -r requirements.txt
-```
-
-**3. Open the notebook**
+**2. Open the notebook**
 ```bash
 jupyter notebook adhd_prediction.ipynb
 ```
